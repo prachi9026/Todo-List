@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" style="-fx-padding: 20; -fx-background-color: #1e1e2e;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.todoappfx.HelloController">
+
+    <Label text="TO-DO APP"
+           style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #cdd6f4;"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="titleField"
+                   promptText="Enter task title..."
+                   prefWidth="300"
+                   style="-fx-background-color: #313244; -fx-text-fill: #cdd6f4;"/>
+        <ComboBox fx:id="priorityBox"
+                  prefWidth="120"
+                  style="-fx-background-color: #313244;"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Add Task"
+                onAction="#onAddTask"
+                style="-fx-background-color: #a6e3a1; -fx-font-weight: bold;"/>
+        <Button text="Mark Done"
+                onAction="#onMarkDone"
+                style="-fx-background-color: #89b4fa; -fx-font-weight: bold;"/>
+        <Button text="Delete"
+                onAction="#onDeleteTask"
+                style="-fx-background-color: #f38ba8; -fx-font-weight: bold;"/>
+        <Button text="Save"
+                onAction="#onSave"
+                style="-fx-background-color: #fab387; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <ListView fx:id="taskListView"
+              prefHeight="400"
+              style="-fx-background-color: #313244;"/>
+
+    <Label fx:id="statusLabel"
+           text=""
+           style="-fx-text-fill: #a6e3a1; -fx-font-size: 13;"/>
+</VBox>
